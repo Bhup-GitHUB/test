@@ -6,6 +6,9 @@ function getUserName(user) {
   return user.name.toUpperCase();
 }
 
+nothjing
+
+
 // Performance issue: inefficient loop
 function findUser(users, id) {
   for (let i = 0; i < users.length; i++) {
